@@ -1,0 +1,512 @@
+@import "tailwindcss";
+:root {
+  --ink: #281832;
+  --night: #1c1026;
+  --gold: #efc483;
+  --muted: #665d67;
+}
+body {
+  background: #fcf9f3;
+  color: var(--ink);
+  font:
+    16px/1.65 Arial,
+    sans-serif;
+}
+button,
+summary,
+select {
+  cursor: pointer;
+}
+.wrap {
+  width: min(86%, 1240px);
+  margin: auto;
+}
+header,
+footer,
+.hero,
+.band {
+  background-color: var(--night);
+  color: #fff8ed;
+}
+header {
+  position: relative;
+  z-index: 4;
+  border-bottom: 1px solid #edca912b;
+}
+header .wrap {
+  height: 84px;
+}
+.brand,
+.btn,
+nav,
+.actions,
+.actions a,
+.copy a,
+summary,
+.kicker,
+.symbol {
+  display: flex;
+  align-items: center;
+}
+.brand,
+h1,
+h2,
+h3,
+blockquote,
+summary {
+  font-family: Georgia, "Times New Roman", serif;
+}
+.brand {
+  font-size: 34px;
+  gap: 9px;
+  letter-spacing: -1.3px;
+}
+.brand svg,
+nav .active,
+nav a:hover,
+footer a:hover,
+em {
+  color: var(--gold);
+}
+nav {
+  gap: clamp(20px, 2.6vw, 44px);
+  font-size: 15px;
+}
+nav a {
+  position: relative;
+  padding: 8px 0;
+}
+nav .active:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  height: 1px;
+  left: 0;
+  right: 0;
+  background: var(--gold);
+}
+.toggle {
+  display: none;
+}
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 40px;
+  background: linear-gradient(115deg, #f8d99d, #e6b371);
+  color: #27162b;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 16px 25px;
+  transition: 0.2s;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+header .btn {
+  padding: 13px 21px;
+  font-size: 14px;
+}
+.hero {
+  background-image: url(../assets/ananya.png);
+  background-size: cover;
+  background-position: 60% center;
+}
+.hero .wrap {
+  padding-block: clamp(65px, 5.8vw, 105px);
+}
+.kicker {
+  text-transform: uppercase;
+  font: 600 12px/1.5 Arial;
+  letter-spacing: 2.6px;
+  color: #925e30;
+  gap: 13px;
+}
+.kicker:before,
+.heading .kicker:after {
+  content: "✦";
+  font-size: 17px;
+  line-height: 1;
+  color: #c18b44;
+  letter-spacing: 0;
+}
+.hero .kicker,
+.hero .kicker:before {
+  color: var(--gold);
+}
+h1,
+h2,
+h3 {
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.hero h1 {
+  font-size: clamp(78px, 7.5vw, 128px);
+  line-height: 0.97;
+  margin: 26px 0 23px;
+}
+.hero p {
+  font-size: clamp(17px, 1.3vw, 21px);
+  max-width: min(45%, 495px);
+  line-height: 1.6;
+  color: #eee7ed;
+}
+.actions {
+  gap: 32px;
+  margin-top: 32px;
+}
+.actions a:last-child {
+  gap: 10px;
+  font-size: 15px;
+}
+.actions a:last-child:hover {
+  color: var(--gold);
+}
+.section {
+  padding-block: clamp(55px, 5vw, 90px);
+}
+.heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+.heading .kicker {
+  justify-content: center;
+  margin-bottom: 13px;
+}
+h2,
+.heading h1 {
+  font-size: clamp(40px, 4vw, 70px);
+}
+h3 {
+  font-size: clamp(26px, 2.1vw, 38px);
+}
+.heading p,
+.cards p,
+.copy p,
+details p {
+  color: var(--muted);
+  margin-top: 16px;
+}
+.cards > * {
+  padding: 32px;
+  border: 1px solid #e7dabc;
+  border-radius: 20px;
+  background: #faf1df;
+  transition: 0.2s;
+}
+.cards > *:first-child {
+  background: #f2edf8;
+  border-color: #e0d6eb;
+}
+.cards > *:nth-child(2) {
+  background: #faede8;
+  border-color: #efd7cf;
+}
+.cards > a:hover {
+  transform: translateY(-5px);
+}
+.symbol {
+  width: 62px;
+  height: 62px;
+  border: 1px solid;
+  border-radius: 50%;
+  justify-content: center;
+  color: #946424;
+}
+.cards > *:first-child .symbol {
+  color: #74518f;
+}
+.cards > *:nth-child(2) .symbol {
+  color: #a25456;
+}
+.cards h3 {
+  margin-top: 25px;
+}
+.cards article {
+  display: flex;
+  flex-direction: column;
+}
+blockquote {
+  font-size: 21px;
+  font-style: italic;
+  margin: 26px 0;
+}
+article .btn {
+  align-self: start;
+  margin-top: auto;
+}
+.birth article:first-child,
+.love article:nth-child(2),
+.career article:last-child {
+  outline: 2px solid #ac753a;
+}
+.band {
+  text-align: center;
+  padding: 75px 7%;
+  background:
+    linear-gradient(#180d27bd, #180d27b0),
+    url(../assets/sky.png) center/cover;
+}
+.band p {
+  margin: 16px 0 26px;
+}
+footer {
+  padding: 38px 0;
+  font-size: 14px;
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 8%;
+  min-height: 78vh;
+}
+.portrait {
+  background: url(../assets/ananya.png) 84% center/cover;
+  aspect-ratio: 0.87;
+  border-radius: 48% 48% 20px 20px;
+}
+.copy h1 {
+  font-size: clamp(52px, 5vw, 85px);
+  margin: 20px 0;
+}
+.copy h3,
+.copy a {
+  margin-top: 28px;
+  gap: 15px;
+}
+.copy a:not(.btn):hover {
+  text-decoration: underline;
+}
+.faq.wrap {
+  max-width: 830px;
+}
+details {
+  border-bottom: 1px solid #d9cfc4;
+  padding: 24px 0;
+}
+summary {
+  font-size: 23px;
+  justify-content: space-between;
+  gap: 18px;
+  line-height: 1.3;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary svg {
+  flex-shrink: 0;
+}
+details[open] svg {
+  transform: rotate(45deg);
+}
+form {
+  padding: 35px;
+  background: white;
+  border-radius: 22px;
+  border: 1px solid #ede1d5;
+}
+label,
+small {
+  display: block;
+  font-size: 14px;
+  margin: 16px 0;
+  color: #56455d;
+}
+input,
+textarea,
+select {
+  display: block;
+  padding: 11px 14px;
+  border: 1px solid #d8cedb;
+  border-radius: 9px;
+  width: 100%;
+  margin-top: 5px;
+  font-size: 16px;
+}
+small {
+  font-size: 13px;
+  margin-bottom: 0;
+}
+@media (max-width: 1050px) {
+  .wrap {
+    width: 91%;
+  }
+  nav {
+    gap: 16px;
+    font-size: 14px;
+  }
+  .brand {
+    font-size: 28px;
+  }
+  header .btn {
+    font-size: 13px;
+    padding: 13px;
+  }
+  .cards > * {
+    padding: 21px;
+  }
+  .actions {
+    gap: 18px;
+  }
+  .hero {
+    background-position: 61% center;
+  }
+  .hero .kicker {
+    letter-spacing: 1.6px;
+  }
+}
+@media (max-width: 900px) {
+  .toggle {
+    display: block;
+  }
+  header .btn {
+    margin-left: auto;
+    margin-right: 20px;
+  }
+  nav {
+    display: none;
+  }
+  nav.expanded {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--night);
+    padding: 22px;
+  }
+  .hero {
+    background-position: 58% center;
+  }
+  .hero h1 {
+    font-size: 70px;
+  }
+  .hero .wrap {
+    padding-block: 50px;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  .split {
+    gap: 32px;
+  }
+}
+@media (max-width: 767px) {
+  header .wrap {
+    height: 68px;
+  }
+  header .btn {
+    display: none;
+  }
+  .brand svg {
+    width: 38px;
+  }
+  .wrap {
+    width: 89%;
+  }
+  .hero {
+    background-image:
+      linear-gradient(to bottom, transparent 55%, var(--night) 98%),
+      url(../assets/ananya.png);
+    background-position: 89% top;
+    background-size: auto 84vw;
+    background-repeat: no-repeat;
+    text-align: center;
+  }
+  .hero .wrap {
+    padding: 71vw 0 44px;
+  }
+  .kicker,
+  .hero .kicker {
+    justify-content: center;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    gap: 8px;
+  }
+  .hero h1 {
+    font-size: clamp(56px, 14vw, 78px);
+    margin: 17px 0;
+  }
+  .hero p {
+    max-width: 420px;
+    margin: auto;
+  }
+  .actions {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 23px;
+  }
+  .actions .btn {
+    padding: 14px 17px;
+    font-size: 14px;
+  }
+  .actions a:last-child {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .section {
+    padding-block: 42px;
+  }
+  .heading {
+    margin-bottom: 26px;
+  }
+  .cards > * {
+    padding: 27px;
+  }
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .portrait {
+    max-width: 420px;
+    width: 100%;
+    margin: auto;
+  }
+  .copy {
+    text-align: center;
+  }
+  .copy a {
+    justify-content: center;
+  }
+  form {
+    padding: 23px;
+  }
+  summary {
+    font-size: 21px;
+  }
+  footer .wrap {
+    flex-direction: column;
+    text-align: center;
+  }
+  footer .flex {
+    justify-content: center;
+  }
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  background: white;
+  padding: 12px;
+  z-index: 10;
+}
+.skip:focus {
+  top: 1rem;
+}
+:focus-visible {
+  outline: 3px solid #bd853b;
+  outline-offset: 4px;
+}
+main:focus {
+  outline: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
